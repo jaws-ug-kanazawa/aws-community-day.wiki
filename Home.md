@@ -10,3 +10,5 @@ AWS Community Day 金沢 2019 準備会 wiki
 - [タスクリスト](https://paper.dropbox.com/doc/Tasks-of-JAWS-UG-Community-Day--AjJ7ABfE8LTiV0wfyjTZxtZtAQ-9wjzxnOWz8lasdIWYQfhE)
 - [準備会連絡先](準備会連絡先)
 - [概算予算](https://docs.google.com/spreadsheets/d/1gKtcXLjpBnrprM_GlEcVV1R8Gghv_uzQZEjy7zUCd_k/edit?usp=sharing)
+- 進捗レポート
+  - [2019-08-23(金)](進捗レポート2019-08-23)
