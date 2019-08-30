@@ -13,6 +13,7 @@
 - [参加企業様への説明企画書](https://paper.dropbox.com/doc/--Aj0j4SU52blOV2EqxQVL~IK_AQ-RiMyMAijPmiulzeyeO0Wq)
 - 進捗レポート
   - [2019-08-23(金)](進捗レポート2019-08-23)
+  - [2019-08-30(金)](進捗レポート2019-08-30)
 
 # 立て替え払い申請
 
