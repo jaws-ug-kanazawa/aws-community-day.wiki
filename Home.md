@@ -24,4 +24,6 @@ GitHub、slack上で、本部OKがでて、物品などを購入した場合、�
 
 # 当日掲示物管理
 
-当日の張り紙やチラシなどはこちらで管理しています。
+当日の張り紙やチラシなどはこちらの[シート](https://docs.google.com/spreadsheets/d/1rOzMBqQ-KTLnODSh8UCcfwSAIQSvN6f4tx84C65aXfQ/edit?usp=sharing)で管理しています。
+当日、印刷して掲示してほしいものを追加したい場合には[こちらのissue](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/19)でご連絡ください。
+
