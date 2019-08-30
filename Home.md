@@ -19,11 +19,10 @@ GitHub、slack上で、本部OKがでて、物品などを購入した場合、�
 
 その際にはPDFで領収書を作成し(宛名は、立替払いした人の自分自身の名前、例えば「加藤真透」にしておいてください）、以下のフォームから申請してください。後日お支払いします。
 
-- [立替払い申請フォーム]()
-- [立替払い・現金出納スプレッドシート]()
+- [立替払い申請フォーム](https://forms.gle/FwdFEZ7pUcrL9GxC9)
+- [立替払い・現金出納スプレッドシート](https://docs.google.com/spreadsheets/d/1n_JBkcWxdkWprVJTmuT7zdF6CXGinljlZHX7XuUv0hY/edit?usp=sharing)
 
 # 当日掲示物管理
 
 当日の張り紙やチラシなどはこちらの[シート](https://docs.google.com/spreadsheets/d/1rOzMBqQ-KTLnODSh8UCcfwSAIQSvN6f4tx84C65aXfQ/edit?usp=sharing)で管理しています。
 当日、印刷して掲示してほしいものを追加したい場合には[こちらのissue](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/19)でご連絡ください。
-
