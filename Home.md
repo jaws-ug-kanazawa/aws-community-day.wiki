@@ -1,4 +1,4 @@
-AWS Community Day 金沢 2019 準備会 wiki
+# AWS Community Day 金沢 2019 準備会 wiki
 
 準備会は JAWS-UG 金沢の slack で連絡しています。
 決まったことは JAWS-UG 公式 slack の #community-day-2019 などにレポートしていきます。
@@ -12,3 +12,11 @@ AWS Community Day 金沢 2019 準備会 wiki
 - [概算予算](https://docs.google.com/spreadsheets/d/1gKtcXLjpBnrprM_GlEcVV1R8Gghv_uzQZEjy7zUCd_k/edit?usp=sharing)
 - 進捗レポート
   - [2019-08-23(金)](進捗レポート2019-08-23)
+
+# 立て替え払い申請
+
+GitHub、slack上で、本部OKがでて、物品などを購入した場合、一時的に立て替え払いが必要です。
+
+その際にはPDFで領収書を作成し(宛名は、立替払いした人の自分自身の名前、例えば「加藤真透」にしておいてください）、以下のフォームから申請してください。後日お支払いします。
+
+- [立替払い申請フォーム]()
