@@ -19,8 +19,8 @@ GitHub、slack上で、本部OKがでて、物品などを購入した場合、�
 
 その際にはPDFで領収書を作成し(宛名は、立替払いした人の自分自身の名前、例えば「加藤真透」にしておいてください）、以下のフォームから申請してください。後日お支払いします。
 
-- [立替払い申請フォーム](https://forms.gle/FwdFEZ7pUcrL9GxC9)
-- [立替払い・現金出納スプレッドシート](https://docs.google.com/spreadsheets/d/1n_JBkcWxdkWprVJTmuT7zdF6CXGinljlZHX7XuUv0hY/edit?usp=sharing)
+- [立替払い申請フォーム](https://docs.google.com/forms/d/e/1FAIpQLScCihc91ZZKePDs_gvwQt9OhptNsuJyr8loTpVnT7NsvDEKng/viewform?usp=pp_url)
+- [立替払い・現金出納スプレッドシート](https://docs.google.com/spreadsheets/d/1oy1TfvV6yV29Ml0JWFjyrmo_HYDNW1Huq9N8Jy6U7es/edit?usp=sharing)
 
 # 当日掲示物管理
 
