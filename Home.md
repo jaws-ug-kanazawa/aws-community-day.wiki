@@ -23,7 +23,7 @@ GitHub、slack上で、本部OKがでて、物品などを購入した場合、�
 - [立替払い・現金出納スプレッドシート](https://docs.google.com/spreadsheets/d/1oy1TfvV6yV29Ml0JWFjyrmo_HYDNW1Huq9N8Jy6U7es/edit?usp=sharing)
 - [立替払い領収書一覧](https://drive.google.com/open?id=0B97kQ9lYmmT4fjNXZ3ZfQ3czZkxhZ2FqQ2l0TmZkM2ZnUEZScmVtV1F5a3FUakE3WHZMTFk)
 
-# 当日掲示物管理
+# 掲示物管理
 
 当日の張り紙やチラシなどはこちらの[シート](https://docs.google.com/spreadsheets/d/1rOzMBqQ-KTLnODSh8UCcfwSAIQSvN6f4tx84C65aXfQ/edit?usp=sharing)で管理しています。
 当日、印刷して掲示してほしいものを追加したい場合には[こちらのissue](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/19)でご連絡ください。
