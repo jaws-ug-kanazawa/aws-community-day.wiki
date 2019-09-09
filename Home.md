@@ -26,6 +26,14 @@ GitHub、slack上で、本部OKがでて、物品などを購入した場合、�
 - [立替払い・現金出納スプレッドシート](https://docs.google.com/spreadsheets/d/1oy1TfvV6yV29Ml0JWFjyrmo_HYDNW1Huq9N8Jy6U7es/edit?usp=sharing)
 - [立替払い領収書一覧](https://drive.google.com/open?id=0B97kQ9lYmmT4fjNXZ3ZfQ3czZkxhZ2FqQ2l0TmZkM2ZnUEZScmVtV1F5a3FUakE3WHZMTFk)
 
+## スポンサーからの支払いフローについて
+
+以下の予定
+
+1. 会計部が用途・領収書PDF・立替日のリストを作成
+2. 会終了後、1.の一式をAWSさまに送付し、JAWS-UG金沢会計部代表口座に振り込み。
+3. 上記1.にそって立替精算、出金台帳に記入すること
+
 # 掲示物管理
 
 当日の張り紙やチラシなどはこちらの[シート](https://docs.google.com/spreadsheets/d/1rOzMBqQ-KTLnODSh8UCcfwSAIQSvN6f4tx84C65aXfQ/edit?usp=sharing)で管理しています。
