@@ -20,6 +20,8 @@
 
 GitHub、slack上で、本部OKがでて、物品などを購入した場合、一時的に立て替え払いが必要です。
 
+※大口で立替が難しい場合には加藤まで相談してください。
+
 その際にはPDFで領収書を作成し(宛名は、立替払いした人の自分自身の名前、例えば「加藤真透」にしておいてください）、以下のフォームから申請してください。後日お支払いします。
 
 - [立替払い申請フォーム](https://docs.google.com/forms/d/e/1FAIpQLScCihc91ZZKePDs_gvwQt9OhptNsuJyr8loTpVnT7NsvDEKng/viewform?usp=pp_url)
