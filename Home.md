@@ -11,6 +11,7 @@
 - [準備会連絡先](準備会連絡先)
 - [概算予算](https://docs.google.com/spreadsheets/d/1gKtcXLjpBnrprM_GlEcVV1R8Gghv_uzQZEjy7zUCd_k/edit?usp=sharing)
 - [参加企業様への説明企画書](https://paper.dropbox.com/doc/--Aj0j4SU52blOV2EqxQVL~IK_AQ-RiMyMAijPmiulzeyeO0Wq)
+- [会場諸注意(下見結果)](https://paper.dropbox.com/doc/--AlOesi8NGxISfj3jOeHOAtHQAQ-ckz7pdOoeXgoF9cnvSEtR)
 - 進捗レポート
   - [2019-08-23(金)](進捗レポート2019-08-23)
   - [2019-08-30(金)](進捗レポート2019-08-30)
