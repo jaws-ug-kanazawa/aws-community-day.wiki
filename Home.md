@@ -7,6 +7,7 @@
 （スポンサーまわりにつきましては、先方にご迷惑などかかるかもしれないのでそこは「できるだけ」です）
 
 - [企画書](https://paper.dropbox.com/doc/JAWS-UG-Kanazawa--AjIqftxpm2weejRsTn7H65pQAQ-j5Ogic0Xj9O4zctTLL2p8)
+  - [スポンサーロゴ投稿フォーム](http://bit.ly/comday2019sponsorlogoform)
 - [タスクリスト](https://paper.dropbox.com/doc/Tasks-of-JAWS-UG-Community-Day--AjJ7ABfE8LTiV0wfyjTZxtZtAQ-9wjzxnOWz8lasdIWYQfhE)
 - [準備会連絡先](準備会連絡先)
 - [概算予算](https://docs.google.com/spreadsheets/d/1gKtcXLjpBnrprM_GlEcVV1R8Gghv_uzQZEjy7zUCd_k/edit?usp=sharing)
