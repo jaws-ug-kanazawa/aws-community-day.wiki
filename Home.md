@@ -7,12 +7,12 @@
 （スポンサーまわりにつきましては、先方にご迷惑などかかるかもしれないのでそこは「できるだけ」です）
 
 - [企画書](https://paper.dropbox.com/doc/JAWS-UG-Kanazawa--AjIqftxpm2weejRsTn7H65pQAQ-j5Ogic0Xj9O4zctTLL2p8)
-  - [スポンサーロゴ登録フォーム](http://bit.ly/comday2019sponsorlogoform)
-  - [登壇者掲載内容登録フォーム](http://bit.ly/comday2019sessionform)
 - [タスクリスト](https://paper.dropbox.com/doc/Tasks-of-JAWS-UG-Community-Day--AjJ7ABfE8LTiV0wfyjTZxtZtAQ-9wjzxnOWz8lasdIWYQfhE)
 - [準備会連絡先](準備会連絡先)
 - [概算予算](https://docs.google.com/spreadsheets/d/1gKtcXLjpBnrprM_GlEcVV1R8Gghv_uzQZEjy7zUCd_k/edit?usp=sharing)
 - [参加企業様への説明企画書](https://paper.dropbox.com/doc/--Aj0j4SU52blOV2EqxQVL~IK_AQ-RiMyMAijPmiulzeyeO0Wq)
+  - [スポンサーロゴ登録フォーム](http://bit.ly/comday2019sponsorlogoform)
+  - [登壇者掲載内容登録フォーム](http://bit.ly/comday2019sessionform)
 - [会場諸注意(下見結果)](https://paper.dropbox.com/doc/--AlOesi8NGxISfj3jOeHOAtHQAQ-ckz7pdOoeXgoF9cnvSEtR)
 - 進捗レポート
   - [2019-08-23(金)](進捗レポート2019-08-23)
