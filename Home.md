@@ -14,6 +14,7 @@
   - [スポンサーロゴ登録フォーム](http://bit.ly/comday2019sponsorlogoform)
   - [登壇者掲載内容登録フォーム](http://bit.ly/comday2019sessionform)
 - [会場諸注意(下見結果)](https://paper.dropbox.com/doc/--AlOesi8NGxISfj3jOeHOAtHQAQ-ckz7pdOoeXgoF9cnvSEtR)
+- [キーノートシナリオ](https://paper.dropbox.com/doc/--AlZpub942PCAbbtMyVchlChZAQ-eiZbWlGB7MnSZ32gSlMk0) 
 - 進捗レポート
   - [2019-08-23(金)](進捗レポート2019-08-23)
   - [2019-08-30(金)](進捗レポート2019-08-30)
