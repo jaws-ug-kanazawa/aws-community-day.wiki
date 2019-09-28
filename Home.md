@@ -11,12 +11,13 @@
 - [準備会連絡先](準備会連絡先)
 - [概算予算](https://docs.google.com/spreadsheets/d/1gKtcXLjpBnrprM_GlEcVV1R8Gghv_uzQZEjy7zUCd_k/edit?usp=sharing)
 - [参加企業様への説明企画書](https://paper.dropbox.com/doc/--Aj0j4SU52blOV2EqxQVL~IK_AQ-RiMyMAijPmiulzeyeO0Wq)
-  - [オファー中](https://docs.google.com/spreadsheets/d/1RO7YT4BH7SeqFxGRXTPirmQ9d9b-C0S9DMla2IWEtXk/edit?usp=sharing)
   - [スポンサーロゴ登録フォーム](http://bit.ly/comday2019sponsorlogoform)
   - [登壇者掲載内容登録フォーム](http://bit.ly/comday2019sessionform)
     - [応募一覧](https://docs.google.com/spreadsheets/d/1NhvbGGOEBaMpbv1NYXsRhoy_3OpDbvGJTRYQGHtmpX8/edit?usp=sharing)
 - [会場諸注意(下見結果)](https://paper.dropbox.com/doc/--AlOesi8NGxISfj3jOeHOAtHQAQ-ckz7pdOoeXgoF9cnvSEtR)
-- [キーノートシナリオ](https://paper.dropbox.com/doc/--AlZpub942PCAbbtMyVchlChZAQ-eiZbWlGB7MnSZ32gSlMk0) 
+- 登壇
+  - [キーノートシナリオ](https://paper.dropbox.com/doc/--AlZpub942PCAbbtMyVchlChZAQ-eiZbWlGB7MnSZ32gSlMk0) 
+  - [枠管理オファー中](https://docs.google.com/spreadsheets/d/1RO7YT4BH7SeqFxGRXTPirmQ9d9b-C0S9DMla2IWEtXk/edit?usp=sharing)
 - 進捗レポート
   - [2019-08-23(金)](進捗レポート2019-08-23)
   - [2019-08-30(金)](進捗レポート2019-08-30)
