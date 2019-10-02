@@ -20,6 +20,7 @@
   - [枠管理オファー中](https://docs.google.com/spreadsheets/d/1RO7YT4BH7SeqFxGRXTPirmQ9d9b-C0S9DMla2IWEtXk/edit?usp=sharing)
 - 搬出搬入
   - [ロジスティクス部搬入搬出表](https://docs.google.com/spreadsheets/d/1KsQG6cpehQqIgtaKsbN3EDsfRDA7vPWyQRx8EXgLFQw/edit?usp=sharing)
+- [スタッフTシャツデザイン発注仕様](https://paper.dropbox.com/doc/T--Al7UKoRaeFAO2hC5PftCXX3jAQ-KLhM0qoZyvtar3cPXmXsj)
 - 進捗レポート
   - [2019-08-23(金)](進捗レポート2019-08-23)
   - [2019-08-30(金)](進捗レポート2019-08-30)
