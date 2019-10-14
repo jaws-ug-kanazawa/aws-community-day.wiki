@@ -22,6 +22,7 @@
   - [ロジスティクス部搬入搬出表](https://docs.google.com/spreadsheets/d/1KsQG6cpehQqIgtaKsbN3EDsfRDA7vPWyQRx8EXgLFQw/edit?usp=sharing)
 - [スタッフTシャツデザイン発注仕様](https://paper.dropbox.com/doc/T--Al7UKoRaeFAO2hC5PftCXX3jAQ-KLhM0qoZyvtar3cPXmXsj)
 - [当日・会場レイアウト図](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/30)
+- [当日・人員配置図](https://docs.google.com/spreadsheets/d/1iHnHPjI5lwrue9aFlhEGsJgTQ8duKn-OTI4VvdSKBgM/edit?usp=sharing)
 - 進捗レポート
   - [2019-08-23(金)](進捗レポート2019-08-23)
   - [2019-08-30(金)](進捗レポート2019-08-30)
