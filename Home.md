@@ -54,3 +54,7 @@ GitHub、slack上で、本部OKがでて、物品などを購入した場合、�
 
 当日の張り紙やチラシなどはこちらの[シート](https://docs.google.com/spreadsheets/d/1rOzMBqQ-KTLnODSh8UCcfwSAIQSvN6f4tx84C65aXfQ/edit?usp=sharing)で管理しています。
 当日、印刷して掲示してほしいものを追加したい場合には[こちらのissue](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/19)でご連絡ください。
+
+# 人員希望
+
+当日、人手がほしい場合 [シートに記入](https://docs.google.com/spreadsheets/d/1iHnHPjI5lwrue9aFlhEGsJgTQ8duKn-OTI4VvdSKBgM/edit?usp=sharing) して [こちらのissue](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/13)で連絡してください。
