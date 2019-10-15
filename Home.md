@@ -16,6 +16,7 @@
     - [応募一覧](https://docs.google.com/spreadsheets/d/1NhvbGGOEBaMpbv1NYXsRhoy_3OpDbvGJTRYQGHtmpX8/edit?usp=sharing)
 - [会場諸注意(下見結果)](https://paper.dropbox.com/doc/--AlOesi8NGxISfj3jOeHOAtHQAQ-ckz7pdOoeXgoF9cnvSEtR)
 - 登壇
+  - 登壇依頼書 (参加企業様への説明企画書を参照)
   - [キーノートシナリオ](https://paper.dropbox.com/doc/--AlZpub942PCAbbtMyVchlChZAQ-eiZbWlGB7MnSZ32gSlMk0) 
   - [枠管理オファー中](https://docs.google.com/spreadsheets/d/1RO7YT4BH7SeqFxGRXTPirmQ9d9b-C0S9DMla2IWEtXk/edit?usp=sharing)
 - 搬出搬入
