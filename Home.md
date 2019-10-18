@@ -19,6 +19,9 @@
   - 登壇依頼書 (参加企業様への説明企画書を参照)
   - [キーノートシナリオ](https://paper.dropbox.com/doc/--AlZpub942PCAbbtMyVchlChZAQ-eiZbWlGB7MnSZ32gSlMk0) 
   - [枠管理オファー中](https://docs.google.com/spreadsheets/d/1RO7YT4BH7SeqFxGRXTPirmQ9d9b-C0S9DMla2IWEtXk/edit?usp=sharing)
+- ハンズオン
+  - [企画書・当日タスク](https://paper.dropbox.com/doc/AWS-Community-Day--Am6kUktG5_bOpNJaLYxt8ofBAg-aPcPdOpHKYLH5YVM9WRUk)
+  - [当日使用ドキュメント](https://paper.dropbox.com/doc/AWS-Community-Day-Kanazawa--Am5_O_kgSFkHiyurQiIiWVRQAQ-kTzas3Ik1hmpUeQ6jRvCw)
 - 搬出搬入
   - [ロジスティクス部搬入搬出表](https://docs.google.com/spreadsheets/d/1KsQG6cpehQqIgtaKsbN3EDsfRDA7vPWyQRx8EXgLFQw/edit?usp=sharing)
 - [スタッフTシャツデザイン発注仕様](https://paper.dropbox.com/doc/T--Al7UKoRaeFAO2hC5PftCXX3jAQ-KLhM0qoZyvtar3cPXmXsj)
