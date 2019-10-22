@@ -29,6 +29,8 @@
 - [当日・人員配置図](https://docs.google.com/spreadsheets/d/1iHnHPjI5lwrue9aFlhEGsJgTQ8duKn-OTI4VvdSKBgM/edit?usp=sharing)
 - 広報
   - [SNS発信計画&文章](https://docs.google.com/spreadsheets/d/1wUiMIYxDEn0YbEdUZm5mHlXIA8VSXVLett_5Tp-hNHQ/edit?usp=sharing)
+  - SNS ハッシュタグ
+    - `#jawsug #awscommunityday `
 - 進捗レポート
   - [2019-08-23(金)](進捗レポート2019-08-23)
   - [2019-08-30(金)](進捗レポート2019-08-30)
