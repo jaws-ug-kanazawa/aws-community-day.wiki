@@ -25,6 +25,7 @@
   - [当日使用ドキュメント](https://paper.dropbox.com/doc/AWS-Community-Day-Kanazawa--Am5_O_kgSFkHiyurQiIiWVRQAQ-kTzas3Ik1hmpUeQ6jRvCw)
 - 搬出搬入
   - [ロジスティクス部搬入搬出表](https://docs.google.com/spreadsheets/d/1KsQG6cpehQqIgtaKsbN3EDsfRDA7vPWyQRx8EXgLFQw/edit?usp=sharing)
+  - [スポンサーさまチラシなど持ち込み・希望アンケート](https://forms.gle/yYM6DWF4L2YeXjgm7)
 - [スタッフTシャツデザイン発注仕様](https://paper.dropbox.com/doc/T--Al7UKoRaeFAO2hC5PftCXX3jAQ-KLhM0qoZyvtar3cPXmXsj)
   - [スタッフ・登壇者Tシャツサイズアンケートフォーム](https://forms.gle/ZKd4CBr3AMBCVUH18)
 - [当日・会場レイアウト図](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/30)
