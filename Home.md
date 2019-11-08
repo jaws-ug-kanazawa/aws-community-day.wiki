@@ -32,6 +32,7 @@
 - [当日・人員配置図](https://docs.google.com/spreadsheets/d/1iHnHPjI5lwrue9aFlhEGsJgTQ8duKn-OTI4VvdSKBgM/edit?usp=sharing)
 - 広報
   - [SNS発信計画&文章](https://docs.google.com/spreadsheets/d/1wUiMIYxDEn0YbEdUZm5mHlXIA8VSXVLett_5Tp-hNHQ/edit?usp=sharing)
+    - パブリッシュしてほしいことありましたら [コチラ](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/17) で連絡ください
   - SNS ハッシュタグ
     - `#jawsug #awscommunityday `
 - 進捗レポート
