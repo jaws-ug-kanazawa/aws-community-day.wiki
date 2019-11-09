@@ -23,6 +23,18 @@
 - ハンズオン
   - [企画書・当日タスク](https://paper.dropbox.com/doc/AWS-Community-Day--Am6kUktG5_bOpNJaLYxt8ofBAg-aPcPdOpHKYLH5YVM9WRUk)
   - [当日使用ドキュメント](https://paper.dropbox.com/doc/AWS-Community-Day-Kanazawa--Am5_O_kgSFkHiyurQiIiWVRQAQ-kTzas3Ik1hmpUeQ6jRvCw)
+- 会場セッティングマニュアル
+  - [受付](WIP:当日受付マニュアル)
+  - 展示室
+  - トラックA
+    - キーノート開始/終了
+    - 昼食配布時
+    - 懇親会準備
+  - トラックB
+    - キーノート開始/終了
+    - 昼食配布時
+    - 懇親会準備
+  - [ハンズオン会場](https://paper.dropbox.com/doc/AWS-Community-Day--AoQ0csZdwhHO532I4UBOJwO~AQ-aPcPdOpHKYLH5YVM9WRUk)
 - 搬出搬入
   - [ロジスティクス部搬入搬出表](https://docs.google.com/spreadsheets/d/1KsQG6cpehQqIgtaKsbN3EDsfRDA7vPWyQRx8EXgLFQw/edit?usp=sharing)
   - [スポンサーさまチラシなど持ち込み・希望アンケート](https://forms.gle/yYM6DWF4L2YeXjgm7)
