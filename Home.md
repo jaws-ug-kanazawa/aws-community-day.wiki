@@ -24,7 +24,7 @@
   - [企画書・当日タスク](https://paper.dropbox.com/doc/AWS-Community-Day--Am6kUktG5_bOpNJaLYxt8ofBAg-aPcPdOpHKYLH5YVM9WRUk)
   - [当日使用ドキュメント](https://paper.dropbox.com/doc/AWS-Community-Day-Kanazawa--Am5_O_kgSFkHiyurQiIiWVRQAQ-kTzas3Ik1hmpUeQ6jRvCw)
 - 会場セッティングマニュアル
-  - [受付](WIP:当日受付マニュアル)
+  - [受付](https://github.com/jaws-ug-kanazawa/aws-community-day/wiki/WIP:当日受付マニュアル)
   - 展示室
   - トラックA
     - キーノート開始/終了
