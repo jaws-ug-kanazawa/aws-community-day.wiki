@@ -23,8 +23,9 @@
 - ハンズオン
   - [企画書・当日タスク](https://paper.dropbox.com/doc/AWS-Community-Day--Am6kUktG5_bOpNJaLYxt8ofBAg-aPcPdOpHKYLH5YVM9WRUk)
   - [当日使用ドキュメント](https://paper.dropbox.com/doc/AWS-Community-Day-Kanazawa--Am5_O_kgSFkHiyurQiIiWVRQAQ-kTzas3Ik1hmpUeQ6jRvCw)
-- 会場セッティングマニュアル
-  - [受付](https://github.com/jaws-ug-kanazawa/aws-community-day/wiki/当日受付マニュアル)
+- 会場セッティング
+  - [当日・会場レイアウト図](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/30#issuecomment-540817455)
+  - [当日・人員配置図](https://docs.google.com/spreadsheets/d/1iHnHPjI5lwrue9aFlhEGsJgTQ8duKn-OTI4VvdSKBgM/edit?  - [受付](https://github.com/jaws-ug-kanazawa/aws-community-day/wiki/当日受付マニュアル)
   - 展示室
   - トラックA
     - キーノート開始/終了
@@ -40,8 +41,7 @@
   - [スポンサーさまチラシなど持ち込み・希望アンケート](https://forms.gle/yYM6DWF4L2YeXjgm7)
 - [スタッフTシャツデザイン発注仕様](https://paper.dropbox.com/doc/T--Al7UKoRaeFAO2hC5PftCXX3jAQ-KLhM0qoZyvtar3cPXmXsj)
   - [スタッフ・登壇者Tシャツサイズアンケートフォーム](https://forms.gle/ZKd4CBr3AMBCVUH18)
-- [当日・会場レイアウト図](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/30)
-- [当日・人員配置図](https://docs.google.com/spreadsheets/d/1iHnHPjI5lwrue9aFlhEGsJgTQ8duKn-OTI4VvdSKBgM/edit?usp=sharing)
+usp=sharing)
 - 広報
   - [SNS発信計画&文章](https://docs.google.com/spreadsheets/d/1wUiMIYxDEn0YbEdUZm5mHlXIA8VSXVLett_5Tp-hNHQ/edit?usp=sharing)
     - パブリッシュしてほしいことありましたら [コチラ](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/17) で連絡ください
