@@ -25,7 +25,8 @@
   - [当日使用ドキュメント](https://paper.dropbox.com/doc/AWS-Community-Day-Kanazawa--Am5_O_kgSFkHiyurQiIiWVRQAQ-kTzas3Ik1hmpUeQ6jRvCw)
 - 会場セッティング
   - [当日・会場レイアウト図](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/30#issuecomment-540817455)
-  - [当日・人員配置図](https://docs.google.com/spreadsheets/d/1iHnHPjI5lwrue9aFlhEGsJgTQ8duKn-OTI4VvdSKBgM/edit?  - [受付](https://github.com/jaws-ug-kanazawa/aws-community-day/wiki/当日受付マニュアル)
+  - [当日・人員配置図](https://docs.google.com/spreadsheets/d/1iHnHPjI5lwrue9aFlhEGsJgTQ8duKn-OTI4VvdSKBgM/edit?)
+  - [受付](https://github.com/jaws-ug-kanazawa/aws-community-day/wiki/当日受付マニュアル)
   - 展示室
   - トラックA
     - キーノート開始/終了
