@@ -25,6 +25,7 @@
   - [企画書・当日タスク](https://paper.dropbox.com/doc/AWS-Community-Day--Am6kUktG5_bOpNJaLYxt8ofBAg-aPcPdOpHKYLH5YVM9WRUk)
   - [当日使用ドキュメント](https://paper.dropbox.com/doc/AWS-Community-Day-Kanazawa--Am5_O_kgSFkHiyurQiIiWVRQAQ-kTzas3Ik1hmpUeQ6jRvCw)
 - 会場セッティング
+  - [マニュアル](https://paper.dropbox.com/doc/--Ao7u5vglAk5MHWCdMvcCCklNAQ-PQRj52LHe3D7qq0N77yoY)
   - [当日・会場レイアウト図](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/30#issuecomment-540817455)
   - [当日・人員配置図](https://docs.google.com/spreadsheets/d/1iHnHPjI5lwrue9aFlhEGsJgTQ8duKn-OTI4VvdSKBgM/edit?usp=sharing)
   - [受付](https://github.com/jaws-ug-kanazawa/aws-community-day/wiki/当日受付マニュアル)
