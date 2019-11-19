@@ -48,6 +48,7 @@
     - パブリッシュしてほしいことありましたら [コチラ](https://github.com/jaws-ug-kanazawa/aws-community-day/issues/17) で連絡ください
   - SNS ハッシュタグ
     - `#jawsug #awscommunityday `
+- [警備マニュアル](https://paper.dropbox.com/doc/--Ao6C~20kO3CWAMu9brHEOrmqAQ-geTTET2UZXI8krmAMdzhZ)
 - 進捗レポート
   - [2019-08-23(金)](進捗レポート2019-08-23)
   - [2019-08-30(金)](進捗レポート2019-08-30)
