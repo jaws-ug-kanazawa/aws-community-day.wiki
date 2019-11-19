@@ -49,6 +49,7 @@
   - SNS ハッシュタグ
     - `#jawsug #awscommunityday `
 - [警備マニュアル](https://paper.dropbox.com/doc/--Ao6C~20kO3CWAMu9brHEOrmqAQ-geTTET2UZXI8krmAMdzhZ)
+- [お弁当配布マニュアル](https://paper.dropbox.com/doc/--Ao5BlJKv3ieR7UlMTSZLHdtqAQ-gN3TV3lsrfTLHHSqWT0vW)
 - 進捗レポート
   - [2019-08-23(金)](進捗レポート2019-08-23)
   - [2019-08-30(金)](進捗レポート2019-08-30)
