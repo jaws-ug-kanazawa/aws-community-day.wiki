@@ -18,6 +18,7 @@
   - [会場配信・収録下準備レポート(機材貸出スポンサーへ提出した)](https://paper.dropbox.com/doc/--AoqxM_j1wVUttZDgRZ~kMOZdAQ-T1Pp5qvTujGCUbjE51W8y)
 - 登壇
   - 登壇依頼書 (参加企業様への説明企画書を参照)
+  - [登壇アナウンスシナリオ](https://docs.google.com/document/d/1p4qvHxedOeB3xTYkVIiy6P9pXj5QS2xN0ez3v1Y_Xpg/edit?usp=sharing)
   - [キーノート&懇親会シナリオ](https://paper.dropbox.com/doc/--AlZpub942PCAbbtMyVchlChZAQ-eiZbWlGB7MnSZ32gSlMk0) 
   - [枠管理オファー中](https://docs.google.com/spreadsheets/d/1RO7YT4BH7SeqFxGRXTPirmQ9d9b-C0S9DMla2IWEtXk/edit?usp=sharing)
   - [配信・収録について許可・不許可アンケート](https://forms.gle/uUZuEMywyf9wAy498)
