@@ -64,6 +64,7 @@
   - [2019-11-13(水)](https://paper.dropbox.com/doc/2019-11-13--Aoj_g6HKkQqc0n9nWzll9QKvAQ-U1tA373EVwHUHzlueD1dB)
   - [2019-11-18(月)](https://paper.dropbox.com/doc/2019-11-18--Ao2YIeFtR4QGwou903oZZY0uAQ-9bbaobEzul7hlZurkB7P4)
 - [事前質問一覧](https://paper.dropbox.com/doc/--AogwnBzXqBqdIgbCx6rjxdERAQ-WrcQzqe5JnxvHUyZbSmfW)
+- [振り返りKPTAシート](https://docs.google.com/document/d/1ch3Aqv7K_V9z3BedlQsIn70aDZyw3UPUaJR9_qB0ly4/edit?usp=sharing)
 
 # 立て替え払い申請
 
